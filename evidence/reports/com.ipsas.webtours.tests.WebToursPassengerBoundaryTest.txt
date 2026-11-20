@@ -1,0 +1,22 @@
+-------------------------------------------------------------------------------
+Test set: com.ipsas.webtours.tests.WebToursPassengerBoundaryTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 10.33 s <<< FAILURE! -- in com.ipsas.webtours.tests.WebToursPassengerBoundaryTest
+com.ipsas.webtours.tests.WebToursPassengerBoundaryTest.shouldRejectNonNumericPassengers -- Time elapsed: 3.871 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: BT-003 : WebTours a accepté abc passager(s) et affiché 4 propositions de vols. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:232)
+	at com.ipsas.webtours.tests.WebToursPassengerBoundaryTest.verifyInvalidPassengerCount(WebToursPassengerBoundaryTest.java:263)
+	at com.ipsas.webtours.tests.WebToursPassengerBoundaryTest.shouldRejectNonNumericPassengers(WebToursPassengerBoundaryTest.java:95)
+
+com.ipsas.webtours.tests.WebToursPassengerBoundaryTest.shouldRejectZeroPassengers -- Time elapsed: 3.197 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: BT-001 : WebTours a accepté 0 passager(s) et affiché 4 propositions de vols. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:232)
+	at com.ipsas.webtours.tests.WebToursPassengerBoundaryTest.verifyInvalidPassengerCount(WebToursPassengerBoundaryTest.java:263)
+	at com.ipsas.webtours.tests.WebToursPassengerBoundaryTest.shouldRejectZeroPassengers(WebToursPassengerBoundaryTest.java:67)
+
+com.ipsas.webtours.tests.WebToursPassengerBoundaryTest.shouldRejectNegativePassengers -- Time elapsed: 3.223 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: BT-002 : WebTours a accepté -1 passager(s) et affiché 4 propositions de vols. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:232)
+	at com.ipsas.webtours.tests.WebToursPassengerBoundaryTest.verifyInvalidPassengerCount(WebToursPassengerBoundaryTest.java:263)
+	at com.ipsas.webtours.tests.WebToursPassengerBoundaryTest.shouldRejectNegativePassengers(WebToursPassengerBoundaryTest.java:82)
+

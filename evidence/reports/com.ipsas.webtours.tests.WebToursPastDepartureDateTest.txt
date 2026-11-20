@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------
+Test set: com.ipsas.webtours.tests.WebToursPastDepartureDateTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 5.915 s <<< FAILURE! -- in com.ipsas.webtours.tests.WebToursPastDepartureDateTest
+com.ipsas.webtours.tests.WebToursPastDepartureDateTest.shouldRejectPastDepartureDate -- Time elapsed: 5.876 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: BT-004 : WebTours accepte une date de départ passée. Nombre de vols : 4 ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:232)
+	at com.ipsas.webtours.tests.WebToursPastDepartureDateTest.shouldRejectPastDepartureDate(WebToursPastDepartureDateTest.java:199)
+

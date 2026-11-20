@@ -1,0 +1,37 @@
+# Maven generated files
+target/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE files
+.idea/
+.classpath
+.project
+.settings/
+
+# Sensitive environment configuration
+.env
+.env.*
+!.env.example
+
+# WebDriver binaries
+chromedriver.exe
+geckodriver.exe
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Eclipse workspace metadata
+.metadata/
+
+# Temporary remote systems files
+RemoteSystemsTempFiles/
+
+# Generated Java modernization tool files
+.github/modernize/
+
+# Eclipse temporary remote systems files
+RemoteSystemsTempFiles/
