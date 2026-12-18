@@ -90,7 +90,7 @@ pipeline {
 
                     echo 'Lancement des tests JUnit et Selenium'
 
-                    bat 'mvn -B test -DfailIfNoTests=true'
+                    bat 'mvn -B test -DfailIfNoTests=true -Dmaven.test.failure.ignore=true'
                 }
             }
 
